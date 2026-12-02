@@ -54,8 +54,6 @@
 ## 수업 점검(팀과제 깃허브저장소 주소 입력)과 기말고사 일정
 - [A반 오전](https://docs.google.com/spreadsheets/d/1A4DQCskKXLJ6AImyag-_CBAeDxbAv1q25jRxJBOwtgM/edit?usp=sharing)
 - [B반 오후](https://docs.google.com/spreadsheets/d/151NAjlkaFgV1H_k17Oo6hbpPbTltkOA69Sn33w3siQE/edit?usp=sharing)
-- [기말고사] 오픈소스소프트웨어 QB 12/15월 4교시 12:00~12:50 2-B202
-- [기말고사] 오픈소스소프트웨어 QA 12/15월 6교시 14:00~14:50 2-B202
 
 ## 팀과제: 다음 내용을 디자인과 팀원들의 협업 활동 평가
 - 내용과 함께 깃허브의 다양한 기능 사용 평가
